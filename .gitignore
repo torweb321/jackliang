@@ -1,0 +1,13 @@
+# Cloudflare / wrangler — never commit local state or secrets
+worker/.wrangler/
+.wrangler/
+*.dev
+
+# Local
+.DS_Store
+*.log
+
+# Secrets are set via `wrangler secret` and never stored in the repo.
+# (No .env containing TG_BOT_TOKEN / TG_CHAT_ID should be committed.)
+.env
+.env.*

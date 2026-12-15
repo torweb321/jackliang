@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>我需要帮助 — AMAA · 亚裔互助联盟</title>
+  <meta name="description" content="非紧急需求：信息、转介或反映关切。即时危险请立即拨打 911。" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav__brand" href="index.html">AMAA · <span data-i18n="brand_full"></span></a>
+      <button class="nav__toggle" aria-label="菜单">☰</button>
+      <div class="nav__links">
+        <a href="index.html"><span data-i18n="nav.home"></span></a>
+        <a href="volunteer.html"><span data-i18n="nav.volunteer"></span></a>
+        <a href="case.html"><span data-i18n="nav.case"></span></a>
+        <a href="community.html"><span data-i18n="nav.community"></span></a>
+        <a href="safety.html"><span data-i18n="nav.safety"></span></a>
+        <a class="active" href="help.html"><span data-i18n="nav.help"></span></a>
+        <a href="about.html"><span data-i18n="nav.about"></span></a>
+      </div>
+      <div class="lang"><a href="../en/help.html">EN</a><a href="help.html" class="active">中</a></div>
+    </nav>
+  </header>
+
+  <section class="hero hero--plain">
+    <div class="hero__inner">
+      <h1 data-i18n="help.title"></h1>
+      <p class="sub" data-i18n="help.form_intro"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width:600px">
+      <div class="callout callout--alert" style="margin-bottom:24px"><strong data-i18n="help.urgent"></strong></div>
+
+      <form data-form="help" data-mailto="care@amaa.org" novalidate>
+        <div class="field">
+          <label data-i18n="help.f_type"></label>
+          <select name="type" required>
+            <option value="threat" data-i18n="help.type_threat"></option>
+            <option value="discrimination" data-i18n="help.type_disc"></option>
+            <option value="info" data-i18n="help.type_info"></option>
+            <option value="other" data-i18n="help.type_other"></option>
+          </select>
+        </div>
+        <div class="field">
+          <label data-i18n="help.f_desc"></label>
+          <textarea name="description" data-i18n-ph="help.f_desc" required></textarea>
+        </div>
+        <div class="field">
+          <label data-i18n="help.f_urgent"></label>
+          <div class="checkbox-row"><input type="radio" name="urgent" value="no" checked /> 否</div>
+          <div class="checkbox-row"><input type="radio" name="urgent" value="yes" /> 是——请与我联系</div>
+        </div>
+        <button class="btn btn--blue btn--block" type="submit" data-i18n="help.submit"></button>
+        <p class="form-status" role="status"></p>
+        <p class="form-note" data-i18n="help.note"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-legal" data-i18n="footer.legal"></div></div>
+  </footer>
+  <script src="../js/app.js?v=1797329466282"></script>
+  <script>
+/* Inlined by gen-inline.js — safe for file:// (no external data files needed). */
+/* AMAA runtime config (client-side)
+ *
+ * Set your Cloudflare Worker URL here, then run:
+ *     node gen-inline.js
+ * to bake it into every page. Leave empty until the Worker is deployed —
+ * forms will fall back to mail in that case (nothing is lost).
+ *
+ *   window.AMAA_API_ENDPOINT = "https://<your-worker>.workers.dev";
+ */
+window.AMAA_API_ENDPOINT = "";
+
+window.AMAA_CONTENT = {
+  "caseAsOf": "2026-12-14",
+  "heroPhoto": {
+    "src": "../assets/portrait.jpg",
+    "alt": "Portrait of Jacky Jie Cai Liang"
+  },
+  "stats": [
+    { "id": "incident", "value": "2026.11.25" },
+    { "id": "passed", "value": "2026.12.04" },
+    { "id": "suspects", "value": "3" },
+    { "id": "cities", "value": "100+" }
+  ],
+  "timeline": [
+    { "date": "2026-11-25", "title": "incident", "body": "incident_body", "accent": "", "img": "img_station", "imgSrc": "../assets/memorial.jpg" },
+    { "date": "2026-11-26 / 12-03", "title": "hospital", "body": "hospital_body", "accent": "", "img": "", "imgSrc": "" },
+    { "date": "2026-12-04", "title": "passed", "body": "passed_body", "accent": "red", "img": "img_photo", "imgSrc": "../assets/portrait.jpg" },
+    { "date": "2026-12-05", "title": "march", "body": "march_body", "accent": "", "img": "img_march", "imgSrc": "../assets/march.jpg" },
+    { "date": "2026-12-07", "title": "charges", "body": "charges_body", "accent": "", "img": "", "imgSrc": "" },
+    { "date": "2026-12-10 / 11", "title": "hearing", "body": "hearing_body", "accent": "", "img": "", "imgSrc": "" },
+    { "date": "2026-12-12", "title": "national_day", "body": "national_day_body", "accent": "green", "img": "img_candles", "imgSrc": "../assets/usa_today.jpg" },
+    { "date": "2026-12-14", "title": "trial", "body": "trial_body", "accent": "red", "img": "", "imgSrc": "" }
+  ],
+  "suspects": [
+    { "name": "17", "who": "w17", "role": "s17_role", "meta": "s17_meta", "accent": "red" },
+    { "name": "13", "who": "w13", "role": "s13_role", "meta": "s13_meta", "accent": "amber" },
+    { "name": "15", "who": "w15", "role": "s15_role", "meta": "s15_meta", "accent": "slate" }
+  ],
+  "gallery": [
+    { "src": "../assets/portrait.jpg", "cap": "gal1_cap", "srcNote": "Public reporting" },
+    { "src": "../assets/memorial.jpg", "cap": "gal2_cap", "srcNote": "Wikimedia Commons (free)" },
+    { "src": "../assets/march.jpg", "cap": "gal3_cap", "srcNote": "Fox News (licensed)" },
+    { "src": "../assets/usa_today.jpg", "cap": "gal4_cap", "srcNote": "USA Today / Yahoo (licensed)" },
+    { "src": "../assets/protect.jpg", "cap": "gal5_cap", "srcNote": "Yahoo (licensed)" },
+    { "src": "../assets/mural.jpg", "cap": "gal6_cap", "srcNote": "Public reporting (licensed)" }
+  ],
+  "videos": [
+    { "id": "FtmUbQMyeO8", "cap": "vid1_cap", "srcNote": "CNN" },
+    { "id": "f7g01hGqqMQ", "cap": "vid2_cap", "srcNote": "Reuters" },
+    { "id": "mjZYma7nBkw", "cap": "vid3_cap", "srcNote": "NewsNation" },
+    { "id": "iAWx6W2J8q8", "cap": "vid4_cap", "srcNote": "FOX 29" },
+    { "id": "Bct4iGp9-dE", "cap": "vid5_cap", "srcNote": "ABC 7 New York" }
+  ],
+  "homeVideo": { "id": "f7g01hGqqMQ", "cap": "vid2_cap", "srcNote": "Reuters" },
+  "alerts": [
+    { "type": "alert", "title": "alert1_title", "body": "alert1_body" },
+    { "type": "activity", "title": "act1_title", "body": "act1_body" }
+  ],
+  "safety": [
+    { "title": "saf1_title", "body": "saf1_body", "src": "saf1_src" },
+    { "title": "saf2_title", "body": "saf2_body", "src": "saf2_src" },
+    { "title": "saf3_title", "body": "saf3_body", "src": "saf3_src" },
+    { "title": "saf4_title", "body": "saf4_body", "src": "saf4_src" }
+  ]
+}
+;
+window.AMAA_I18N = {
+  "brand": "AMAA",
+  "brand_full": "亚裔互助联盟",
+  "nav": {
+    "home": "首页",
+    "volunteer": "成为志愿者",
+    "case": "案件与社区",
+    "community": "社区信息",
+    "safety": "安全资源",
+    "help": "我需要帮助",
+    "about": "关于我们",
+    "collab": "专业协作"
+  },
+  "lang_label": "语言",
+
+  "hero": {
+    "title": "为梁杰财团结。为亚裔安全并肩而行。",
+    "sub": "一个专业驱动、行动导向的互助网络：把分散的亚裔社区安全关切，转化为可协调的互助力量——基于事实、专家主导、非党派。",
+    "cta_primary": "成为志愿者",
+    "cta_secondary": "提交本地动态",
+    "note": "不筹款。不转介个案证据。只讲事实。"
+  },
+
+  "home_summary": {
+    "title": "目前进展",
+    "lede": "案件与社区反应的简洁摘要，可持续更新。以下为关键节点，完整时间线见下一页。近期焦点是 17 岁嫌犯的成人审判。"
+  },
+
+  "home_focus": {
+    "title": "三个关注点",
+    "list": [
+      "17 岁嫌犯在刑事法院按成人审理、不认罪——审判在即",
+      "家属到场，全美 100+ 城市、45+ 州持续守夜",
+      "检方尚未将此案定性为仇恨犯罪"
+    ],
+    "cta": "完整时间线与状态 →"
+  },
+
+  "home": {
+    "quick_title": "我们在做什么",
+    "quick": [
+      "案件与社区行动——有来源、可持续更新的时间线",
+      "安全资源——官方指引的清晰转述",
+      "志愿者网络——专家与媒体随时待命",
+      "社区信息板——安全动态与活动协调"
+    ],
+    "community_lede": "社区此刻在做什么——全美、加拿大 100+ 场集会与守夜，覆盖 45+ 州。",
+    "cta_sub": "安全专家、记者、翻译、法律与活动协调者是我们最需要的人手。不涉及资金——你的付出是专业、时间与技能。"
+  },
+
+  "stats": {
+    "incident": "事发日期",
+    "passed": "离世日期",
+    "suspects": "涉案青少年",
+    "cities": "行动城市与州"
+  },
+
+  "timeline": {
+    "heading": "案件时间线",
+    "asof": "事实截至",
+    "incident": "事发",
+    "incident_body": "梁杰财下班后在布鲁克林 D线地铁及 Fort Hamilton Parkway 站月台遭三名青少年袭击，头部严重受伤。",
+    "hospital": "医院抢救",
+    "hospital_body": "梁杰财在医院处于危急状态、昏迷。相关监控与现场视频陆续公开，引发广泛关注。",
+    "passed": "离世",
+    "passed_body": "梁杰财伤重不治，终年 42 岁。家属决定捐献器官。",
+    "march": "大规模行动开启",
+    "march_body": "数千人参加布鲁克林大桥游行，要求正义与公共安全。",
+    "charges": "指控正式确定",
+    "charges_body": "17 岁嫌犯被以二级谋杀等罪名起诉并按成人程序处理；13 岁男孩在家事法庭面临相关指控；15 岁女孩面临较轻指控。",
+    "hearing": "庭审关键节点",
+    "hearing_body": "家事法庭：法官认为检方「15 岁女孩引发致死冲突」的论点缺乏说服力；事实认定听证会延期，下次听证会定于 12 月 14 日。",
+    "national_day": "全国梁杰财纪念日",
+    "national_day_body": "全美、加拿大 100+ 城市举行集会、游行与烛光守夜，覆盖至少 45 州。家属抵达美国并参加守夜，社区行动持续。",
+    "trial": "17 岁嫌犯按成人审判",
+    "trial_body": "17 岁的 Naizaya Gaddist 于布鲁克林刑事法院出庭，对二级谋杀等多项指控不认罪。法官在观看监控与手机录像后，维持案件在刑事（非家事）法院审理；其被无保释羁押，下次出庭 2027 年 2 月 8 日。"
+  },
+
+  "suspects": {
+    "heading": "目前涉案人员状态",
+    "asof": "截至",
+    "s17_role": "Naizaya Gaddist，17 岁 · 二级谋杀等多项指控 · 不认罪 · 按成人程序在刑事法院无保释羁押",
+    "s17_meta": "下次出庭 2027 年 2 月 8 日；若定罪最高可判终身监禁",
+    "s13_role": "案发时 12 岁 · 谋杀相关 · 家事法庭 · 羁押中",
+    "s13_meta": "初始羁押最高约 18 个月，可延长",
+    "s15_role": "Yana Jackson，15 岁 · 企图攻击、恐吓、逃票等（轻罪）· 羁押中",
+    "s15_meta": "12 月 14 日再次驳回释放申请，继续羁押"
+  },
+
+  "community": {
+    "title": "社区信息与行动协调",
+    "intro": "这里是社区互助的信息板，不是案件证据渠道。你可以告诉我们三件事：某个街区最近反复出现的安全情况、一次即将举行的活动、或者某项需要人手协调的工作。我们会逐条人工审阅，把有价值的内容整理成去掉个人信息的卡片，发布在下面供社区参考。",
+    "what_send_title": "你可以发什么",
+    "what_send": [
+      "安全动态：某条地铁线 / 某个街区最近反复发生的不安事件（时间、地点、大致情况）",
+      "活动信息：集会、守夜、游行的时间地点，或「这里还需要人手 / 物资」的协调需求",
+      "互助需求：社区组织需要媒体记录、翻译、志愿者或信息核实"
+    ],
+    "what_happens_title": "发给我们之后",
+    "what_happens": [
+      "我们人工审阅每条来信，判断是否有公共价值",
+      "有价值的内容去个人化后，整理成下方的「安全关注」或「活动协调」卡片"
+      , "个案案件证据我们一律不处理——那类请直接联系官方（见下方声明）",
+      "无法去个人化、或涉及未成年人的内容，我们不公开，仅内部记录"
+    ],
+    "three": [
+      "本平台不替代警方。若你正面临人身威胁，请立即拨打 911 / 当地警方。",
+      "我们收集的是社区安全趋势与活动信息——不收集个案证据，也不转介给执法部门。",
+      "请尽量匿名提交。我们仅用于整理与协调互助，绝不外传或公开个人身份。"
+    ],
+    "email_label": "把以上任一类信息发到我们的邮箱：",
+    "email": "care@amaa.org",
+    "cards_title": "已发布卡片",
+    "card_alert": "安全关注",
+    "card_activity": "活动协调",
+    "alert1_title": "某布鲁克林街区地铁站口多次发生事件的社区趋势",
+    "alert1_body": "来自社区报告的去个人化趋势。行动前请对照本地新闻与官方渠道核实；如遇危险，请拨 911。",
+    "act1_title": "烛光守夜 · 纽约 · 12 月 12 日",
+    "act1_body": "协调媒体记录与现场报道。活动的时间与地点请向主办方邮箱索取。"
+  },
+
+  "volunteer": {
+    "title": "成为志愿者",
+    "lede": "我们最需要的是安全专家与记者。不涉及任何资金——你的付出是专业、时间与技能。",
+    "fields": {
+      "name": "姓名 / 称呼",
+      "email": "邮箱",
+      "tz": "时区",
+      "city": "城市",
+      "category": "专业类别（可多选）",
+      "cat_security": "安全专家",
+      "cat_media": "记者 / 媒体人",
+      "cat_content": "内容创作者",
+      "cat_legal": "法律背景",
+      "cat_translate": "翻译",
+      "cat_event": "活动组织",
+      "cat_video": "视频整理",
+      "cat_other": "其他",
+      "direction": "希望贡献的方向",
+      "availability": "可投入时间",
+      "intro": "一句话自我介绍",
+      "submit": "提交",
+      "note": "我们会逐条人工审阅，并联系你进入对应专业群组。仅保存上方字段。"
+    }
+  },
+
+  "safety": {
+    "title": "安全资源中心",
+    "lede": "官方机构指引的转述，力求清晰。这是信息，不是专业建议——紧急情况请拨 911。",
+    "disc": "官方资源与求助热线",
+    "disc_prof": "专家专栏",
+    "exp_disc": "由署名、有资质的专家贡献。AMAA 不背书或保证其专业建议。",
+    "saf1_title": "向 NYPD 报案",
+    "saf1_body": "纽约的非紧急情况，可通过当地分局或 NYPD 在线服务报案。妥善记录日期、地点及你合法持有的影像。",
+    "saf1_src": "nypd.gov",
+    "saf2_title": "911 / 当地急救",
+    "saf2_body": "若你或他人正面临即时危险，请拨 911（或所在国急救号码）。切勿与威胁者对抗。",
+    "saf2_src": "急救服务",
+    "saf3_title": "心理支持",
+    "saf3_body": "暴力事件后的创伤与哀伤是正常的。美国 988 自杀与危机生命线全天候提供电话或短信支持。",
+    "saf3_src": "988lifeline.org",
+    "saf4_title": "本地社会服务",
+    "saf4_body": "211 可连接本地社会服务，包括法律援助与翻译。支持多种语言。",
+    "saf4_src": "211.org"
+  },
+
+  "collab": {
+    "title": "专业协作",
+    "media": "媒体与事实支持",
+    "media_body": "事实资料包、已核实时间线与采访对接——基于事实，不带立场。通过邮箱索取最新资料包。",
+    "security": "安全专家专区",
+    "security_body": "以本人姓名与资质提交安全内容与建议，经审核后发布；AMAA 不背书相关建议。"
+  },
+
+  "help": {
+    "title": "我需要帮助",
+    "urgent": "若你正面临即时危险，请立即拨打 911 / 当地警方。",
+    "form_intro": "非紧急需求——信息、转介或反映关切——请用下方表单。我们会审阅并邮件回复。",
+    "f_type": "需求类型",
+    "type_threat": "人身威胁 / 安全关切",
+    "type_disc": "歧视 / 骚扰反映",
+    "type_info": "信息咨询",
+    "type_other": "其他",
+    "f_desc": "简述（可匿名）",
+    "f_urgent": "是否紧急？",
+    "submit": "发送",
+    "note": "我们将以邮件回复。任何即时事项请先使用 911。"
+  },
+
+  "about": {
+    "title": "关于 AMAA",
+    "p1": "AMAA 起于对梁杰财案的回应：汇聚专业力量——安全专家、记者、翻译、法律与活动协调者——让面对安全威胁的亚裔社区不再孤军奋战。",
+    "p2": "我们准确共享事实、支持报道、收集整理并协调社区活动与安全信息，把需要帮助的人与能提供帮助的人连接起来。",
+    "p3_no_fund": "我们不筹款。我们不收集或转介个案证据。我们不是执法机构。",
+    "principles": "核心原则",
+    "principles_list": [
+      "本阶段完全不涉及捐款或筹款",
+      "基于事实、有来源；理性、建设性的调性",
+      "强调专业志愿者，尤其安全专家与记者",
+      "展示社区行动，收集整理并协调活动与信息",
+      "所有投稿人工审核；隐私优先"
+    ]
+  },
+
+  "footer": {
+    "tag": "专业、理性、建设性。事实、互助与社区力量。",
+    "col_explore": "浏览",
+    "col_contact": "联系",
+    "inbox": "社区邮箱",
+    "legal": "本站是社区信息与互助网络，不是执法机构，不收集或转介个案证据，也不筹款。内容基于公开报道整理，仅供参考，以法院与检方官方公布为准。紧急事项请拨 911。"
+  },
+
+  "misc": {
+    "last_updated": "最后更新",
+    "media_station": "【配图建议】地铁站外景 / 事发地点示意图",
+    "media_photo": "【配图建议】梁杰财生前温和笑容照片（可黑白处理）",
+    "media_march": "【配图建议】布鲁克林大桥游行大场面",
+    "media_candles": "【配图建议】各地烛光守夜"
+  },
+
+  "case": {
+    "hero_cap": "梁杰财，42 岁，布鲁克林中餐厅厨师。照片：公开报道。",
+    "footed": "事发",
+    "img_station": "Fort Hamilton Parkway 站纪念鲜花",
+    "img_station_src": "Wikimedia Commons",
+    "img_photo": "梁杰财生前照片",
+    "img_photo_src": "公开报道",
+    "img_march": "布鲁克林大桥集会——民众手持肖像与国旗",
+    "img_march_src": "Fox News（需授权）",
+    "img_candles": "全国梁杰财纪念日 · 社区行动",
+    "img_candles_src": "USA Today / Yahoo（需授权）",
+    "gallery_title": "社区与纪念 · 图片墙",
+    "gallery_note": "官方 / 已授权及公有领域图片，已自托管。在此补充更多已授权或自拍影像。",
+    "gallery_video": "精选社区影像",
+    "gallery_video_note": "嵌入的新闻报道（主流媒体）。官方授权影像到位后可替换。",
+    "vid1_cap": "全美各地集会要求为梁杰财伸张正义",
+    "vid2_cap": "纽约烛光守夜",
+    "vid3_cap": "家属律师回应：是否属仇恨犯罪？",
+    "vid4_cap": "70+ 城市集会 · 全国梁杰财纪念日",
+    "vid5_cap": "家属到案发车站参加烛光守夜",
+    "gal1_cap": "梁杰财（Jacky Jie Cai Liang）· 肖像",
+    "gal2_cap": "Fort Hamilton Parkway 站纪念点",
+    "gal3_cap": "布鲁克林大桥集会",
+    "gal4_cap": "纽约各地的守夜与哀悼",
+    "gal5_cap": "「守护亚裔生命」抗议",
+    "gal6_cap": "壁画纪念"
+  },
+
+  "suspect_who": {
+    "17": "Naizaya Gaddist · 按成人起诉",
+    "13": "男孩 · 家事法庭（案发时 12 岁）",
+    "15": "Yana Jackson · 家事法庭"
+  },
+
+  "case_update": {
+    "label": "最新 · 12 月 14 日",
+    "body": "检方尚未将此案定性为仇恨犯罪。家属（含 11 岁儿子、母亲）已获特急签证抵达美国，参加了周末事发地铁站的守夜；葬礼预计 12 月 18 日在布鲁克林举行。GoFundMe（由表哥 Jimmy Wu 主持）已筹集约 1000–1200 万美元，属平台历史最大规模之一，曾暂停捐款，可能重开或转为基金会。"
+  }
+}
+;
+</script>
+  <script src="../js/app.js?v=1797330789731"></script>
+
+</body>
+</html>

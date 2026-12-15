@@ -1,0 +1,10 @@
+# AMAA form-receiver Worker (form → Telegram Bot)
+name = "amaa-submit"
+main = "submit.js"
+compatibility_date = "2025-01-01"
+
+# Secrets are NOT stored here. Set once, server-side only:
+#   cd worker && npx wrangler secret put TG_BOT_TOKEN
+#   npx wrangler secret put TG_CHAT_ID
+#   npx wrangler secret put REDACT      # optional, "1" to strip personal fields
+#   npx wrangler secret put SMTP_TO     # optional, mail record-keeping address
